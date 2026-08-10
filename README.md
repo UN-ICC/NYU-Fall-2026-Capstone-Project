@@ -170,6 +170,42 @@ Suggested evaluation dimensions include:
 
 Students may also propose additional evaluation criteria.
 
+<details>
+<summary><strong>📚 Additional Resources</strong> — international standards to evaluate AI responses against</summary>
+
+#### Family planning and contraception
+- [WHO Medical Eligibility Criteria for Contraceptive Use, 6th edition (2025)](https://www.ncbi.nlm.nih.gov/books/NBK619475/)
+- [WHO Selected Practice Recommendations for Contraceptive Use, 4th edition (2025)](https://www.who.int/publications/i/item/B09598)
+- [UNFPA Family Planning Strategy 2022–2030](https://www.unfpa.org/publications/unfpa-strategy-family-planning-2022-2030)
+- [List of High Impact Practices in Family Planning](https://fphighimpactpractices.org/briefs/family-planning-high-impact-practices-list/)
+- [WHO/USAID/JHU Family Planning: A Global Handbook for Providers (2022)](https://fphandbook.org/)
+
+#### Maternal and newborn health
+- [WHO Antenatal Care Recommendations (2016)](https://www.who.int/publications/i/item/9789241549912)
+- [WHO Postnatal Care Recommendations (2022)](https://www.who.int/publications/i/item/9789240045989)
+- [WHO-FIGO-ICM Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage (2025)](https://iris.who.int/server/api/core/bitstreams/88bf11a5-93b6-4d6b-bdaa-856b46c8ed3c/content)
+
+#### Adolescent health
+- [WHO Global Standards for Quality Health Care Services for Adolescents (2025)](https://www.who.int/publications/i/item/9789240114012)
+- [WHO Guideline on Preventing Early Pregnancy and Poor Reproductive Outcomes Among Adolescents in LMICs (2025)](https://www.ncbi.nlm.nih.gov/books/NBK616317/)
+
+#### GBV
+- [WHO, UNFPA, UNHCR — Clinical Management of Rape and Intimate Partner Violence Survivors (2020)](https://iris.who.int/server/api/core/bitstreams/13f3761a-5518-4b27-92d6-a5e6c7aa283e/content)
+- [IASC Guidelines for Integrating Gender-Based Violence Interventions in Humanitarian Action (2015)](https://interagencystandingcommittee.org/sites/default/files/migrated/2021-03/IASC%20Guidelines%20for%20Integrating%20Gender-Based%20Violence%20Interventions%20in%20Humanitarian%20Action,%202015.pdf)
+
+#### Humanitarian and crisis settings
+- [UNFPA Minimum Initial Service Package (MISP) for SRH in Crisis Situations (2020)](https://www.unfpa.org/resources/minimum-initial-service-package-misp-srh-crisis-situations)
+- [Inter-Agency Field Manual on Reproductive Health in Humanitarian Settings (2018)](https://emergency.unhcr.org/sites/default/files/IAWG,Inter-agency%20Field%20Manual%20on%20Reproductive%20Health%20in%20Humanitarian%20Settings,%202018.pdf)
+
+#### Essential medicines
+- [WHO Model List of Essential Medicines (2025)](https://www.who.int/publications/i/item/B09474)
+
+#### Quality of care and self-care
+- [WHO Guideline on Self-Care Interventions for Health and Well-Being (2022)](https://www.who.int/publications/i/item/9789240052192)
+- [WHO Standards for Improving Quality of Maternal and Newborn Care in Health Facilities (2016)](https://www.who.int/publications/i/item/9789241511216)
+
+</details>
+
 ---
 
 ## 3. Final Report
