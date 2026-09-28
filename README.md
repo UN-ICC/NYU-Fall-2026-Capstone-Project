@@ -50,6 +50,7 @@ Students are encouraged to:
 | **Demographic and Health Surveys (DHS)** | Household-level reproductive and maternal health survey data across LMICs.<br>https://dhsprogram.com |
 | **World Bank Gender Data Portal** | Gender and health indicators for identifying priority countries and topics.<br>https://genderdata.worldbank.org |
 | **Population Data Portal** | Detailed country-level population data and visualizations.<br>https://pdp.unfpa.org |
+| UNFPA Strategic Plan – Where Are We Working? | Overview of UNFPA’s priority countries, country classification, and resource allocation approach.<br>https://www.unfpa.org/strategic-plan-2022/where |
 
 ---
 
